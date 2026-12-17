@@ -3,6 +3,8 @@
 
 **NPM:** 20241320022
 
+**Program Studi:** Sistem Informasi
+
 **Mata Kuliah:** Pemrograman Modern (Python)
 
 **Materi:** Jawaban Latihan Soal Teori (Modul Bahan Ajar: Pengolahan dan Visualisasi Data Menggunakan NumPy, Pandas, Matplotlib/Seaborn)
